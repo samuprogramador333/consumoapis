@@ -1,0 +1,14 @@
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.foto {
+  width: 200px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+img {
+  width: 100%;
+}
